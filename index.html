@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DRESSCODE | Your Personal Fashion Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="top-header">
+
+    <div class="logo">
+        ✨ DRESSCODE
+    </div>
+
+    <nav>
+        <a href="#home" class="nav-link active" data-page="home">
+            Home
+        </a>
+
+        <a href="#wardrobe" class="nav-link" data-page="wardrobe">
+            Wardrobe
+        </a>
+
+        <a href="#planner" class="nav-link" data-page="planner">
+            Outfits
+        </a>
+
+        <a href="#planner" class="nav-link" data-page="planner">
+            Planner
+        </a>
+
+        <a href="#favourites" class="nav-link" data-page="favourites">
+            ♥ Favourites
+        </a>
+
+        <a href="#about" class="nav-link" data-page="about">
+            About
+        </a>
+    </nav>
+
+    <button id="theme-toggle" aria-label="Toggle theme">
+        🌙
+    </button>
+
+</header>
+
+<main>
+
+<!-- HOME PAGE -->
+<section id="page-home" class="page active">
+
+    <div class="hero">
+
+        <p class="hero-label">YOUR PERSONAL FASHION STUDIO</p>
+
+        <h1>Discover Your Own Style.</h1>
+
+        <p>
+            Find your perfect outfit, explore new aesthetics
+            and create looks that express who you are.
+        </p>
+
+        <button id="start-planning" class="primary-btn">
+            Explore Outfits →
+        </button>
+
+    </div>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <h3>✦ Outfit Generator</h3>
+            <p>Discover new outfit combinations for every occasion.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>♡ My Wardrobe</h3>
+            <p>Organise your personal clothing collection.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>✧ Save Your Style</h3>
+            <p>Keep your favourite fashion looks ready anytime.</p>
+        </div>
+
+    </div>
+
+    <div class="home-gallery">
+
+        <h2>Explore The Aesthetic</h2>
+
+        <p>Find inspiration for your next look.</p>
+
+        <div class="dresscode-photo-gallery">
+
+            <article class="dresscode-photo-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                     alt="Fashion outfit">
+
+                <div class="dresscode-photo-info">
+                    <small>01 · EVERYDAY STYLE</small>
+                    <h4>Casual Chic</h4>
+                    <a href="https://www.pinterest.com/search/pins/?q=casual%20chic%20outfits"
+                       target="_blank">Explore Pinterest ↗</a>
+                </div>
+            </article>
+
+            <article class="dresscode-photo-card">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700"
+                     alt="Elegant fashion">
+
+                <div class="dresscode-photo-info">
+                    <small>02 · ELEGANT STYLE</small>
+                    <h4>Old Money Aesthetic</h4>
+                    <a href="https://www.pinterest.com/search/pins/?q=old%20money%20outfits"
+                       target="_blank">Explore Pinterest ↗</a>
+                </div>
+            </article>
+
+            <article class="dresscode-photo-card">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
+                     alt="Street fashion">
+
+                <div class="dresscode-photo-info">
+                    <small>03 · STREET STYLE</small>
+                    <h4>Modern Streetwear</h4>
+                    <a href="https://www.pinterest.com/search/pins/?q=streetwear%20aesthetic"
+                       target="_blank">Explore Pinterest ↗</a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WARDROBE PAGE -->
+<section id="page-wardrobe" class="page">
+
+    <div class="wardrobe-heading">
+        <p>YOUR PERSONAL COLLECTION</p>
+        <h1>My Digital Wardrobe</h1>
+
+        <p>
+            Upload your clothing photos and organise
+            your personal fashion collection.
+        </p>
+    </div>
+
+    <div class="wardrobe-upload-panel">
+
+        <div class="wardrobe-upload-copy">
+
+            <span class="wardrobe-upload-icon">＋</span>
+
+            <div>
+                <h2>Add Clothes To Your Wardrobe</h2>
+
+                <p>
+                    Upload your favourite clothing pictures
+                    and create your digital wardrobe.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="wardrobe-controls">
+
+            <label class="file-picker" for="wardrobe-image">
+                Choose Clothing Photo
+            </label>
+
+            <input type="file"
+                   id="wardrobe-image"
+                   accept="image/*">
+
+            <select id="wardrobe-category">
+                <option value="tops">Tops</option>
+                <option value="bottoms">Bottoms</option>
+                <option value="shoes">Shoes</option>
+                <option value="accessories">Accessories</option>
+            </select>
+
+            <input type="text"
+                   id="wardrobe-name"
+                   placeholder="Enter clothing name"
+                   maxlength="40">
+
+            <button id="add-wardrobe-item" class="primary-btn">
+                + Add To Wardrobe
+            </button>
+
+        </div>
+
+        <p class="wardrobe-note">
+            Your uploaded photos are saved in this browser.
+        </p>
+
+    </div>
+
+    <div class="wardrobe-list-heading">
+
+        <div>
+            <h2>Your Clothing Collection</h2>
+            <p id="wardrobe-count">0 uploaded items</p>
+        </div>
+
+        <button id="clear-wardrobe" class="secondary-btn">
+            Clear Collection
+        </button>
+
+    </div>
+
+    <div id="wardrobe-grid" class="wardrobe-grid">
+
+        <div class="empty-state">
+            <div class="empty-symbol">＋</div>
+            <h3>Your wardrobe is waiting.</h3>
+            <p>Upload your first clothing photo.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OUTFIT PLANNER PAGE -->
+<section id="page-planner" class="page">
+
+    <div class="planner-heading">
+
+        <p>CREATE YOUR PERFECT LOOK</p>
+
+        <h1>Outfit Studio</h1>
+
+        <p>
+            Choose your occasion and discover
+            a new aesthetic outfit.
+        </p>
+
+    </div>
+
+
+    <!-- OCCASIONS -->
+    <div class="occasion-section">
+
+        <h2>Choose Your Occasion</h2>
+
+        <div class="occasion-container">
+
+            <button class="occasion-card selected"
+                    data-occasion="College">
+                🎓 College
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Office">
+                💼 Office
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Casual Outing">
+                ☕ Casual
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Party">
+                ✨ Party
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Wedding">
+                💍 Wedding
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Travel">
+                ✈️ Travel
+            </button>
+
+            <button class="occasion-card"
+                    data-occasion="Sports/Gym">
+                🏋️ Sports
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FILTERS -->
+    <div class="preferences">
+
+        <div>
+            <label for="weather-select">WEATHER</label>
+
+            <select id="weather-select">
+                <option value="Any">Any Weather</option>
+                <option value="Sunny">Sunny</option>
+                <option value="Rainy">Rainy</option>
+                <option value="Cold">Cold</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="style-select">YOUR STYLE</label>
+
+            <select id="style-select">
+                <option value="Any">Any Style</option>
+                <option value="Casual">Casual</option>
+                <option value="Formal">Formal</option>
+                <option value="Party">Party</option>
+                <option value="Sporty">Sporty</option>
+            </select>
+        </div>
+
+    </div>
+
+
+    <!-- GENERATED OUTFIT -->
+    <div class="outfit-section">
+
+        <p class="section-eyebrow">YOUR PERSONAL LOOK</p>
+
+        <h2 id="outfit-title">Your Outfit</h2>
+
+        <p id="look-number">Look #0</p>
+
+        <div id="outfit-preview" class="outfit-preview">
+
+            <p>
+                Select an occasion and generate your outfit.
+            </p>
+
+        </div>
+
+        <!-- JS ADDS THE CLOTHING PHOTO GALLERY HERE -->
+
+        <div class="outfit-buttons">
+
+            <button id="generate-btn" class="primary-btn">
+                ✨ Generate Outfit
+            </button>
+
+            <button id="another-btn">
+                Another Look ↻
+            </button>
+
+            <button id="save-btn">
+                ♡ Save Favourite
+            </button>
+
+            <button id="reset-btn">
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- MANUAL OUTFIT -->
+    <div class="manual-section">
+
+        <p class="section-eyebrow">DESIGN YOUR OWN LOOK</p>
+
+        <h2>Create Your Own Outfit</h2>
+
+        <p>
+            Mix and match clothing items to create your own style.
+        </p>
+
+        <div class="manual-controls">
+
+            <div>
+                <label for="manual-top">TOP</label>
+
+                <select id="manual-top">
+                    <option value="">Select Top</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="manual-bottom">BOTTOM</label>
+
+                <select id="manual-bottom">
+                    <option value="">Select Bottom</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="manual-shoes">SHOES</label>
+
+                <select id="manual-shoes">
+                    <option value="">Select Shoes</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="manual-accessory">ACCESSORIES</label>
+
+                <select id="manual-accessory">
+                    <option value="">Select Accessory</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button id="apply-manual" class="primary-btn">
+            Create My Outfit →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- FAVOURITES PAGE -->
+<section id="page-favourites" class="page">
+
+    <div class="favourites-heading">
+
+        <p>YOUR PERSONAL STYLE COLLECTION</p>
+
+        <h1>♡ My Favourite Outfits</h1>
+
+        <p id="favourite-summary">
+            Your saved outfits will appear here.
+        </p>
+
+    </div>
+
+    <div id="favourites-grid" class="favourites-grid">
+
+        <p>No favourite outfits saved yet.</p>
+
+    </div>
+
+    <button id="clear-favourites" class="secondary-btn">
+        Clear All Favourites
+    </button>
+
+</section>
+
+
+<!-- ABOUT PAGE -->
+<section id="page-about" class="page">
+
+    <div class="about-content">
+
+        <p>WELCOME TO OUR WORLD</p>
+
+        <h1>About DRESSCODE</h1>
+
+        <p>
+            DRESSCODE is your personal fashion studio.
+            Explore outfit combinations, organise your wardrobe
+            and discover your unique fashion identity.
+        </p>
+
+        <h2>Our Features</h2>
+
+        <ul>
+            <li>Random outfit generation</li>
+            <li>Occasion-based outfit suggestions</li>
+            <li>Personal digital wardrobe</li>
+            <li>Clothing photo gallery</li>
+            <li>Manual outfit selection</li>
+            <li>Favourite outfit collection</li>
+            <li>Pinterest fashion inspiration</li>
+        </ul>
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Make everyday fashion easier, more creative
+            and more enjoyable.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    
+</footer>
+
+
+<!-- NOTIFICATION -->
+<div id="toast" class="toast"></div>
+
+</body>
+</html>
