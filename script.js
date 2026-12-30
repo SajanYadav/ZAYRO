@@ -1,13 +1,5 @@
-// ==========================================
-// DRESSCODE - COMPLETE JAVASCRIPT
-// OUTFIT PLANNER + CLOTHING PHOTOS + PINTEREST
-// ==========================================
 
 const $ = id => document.getElementById(id);
-
-// ==========================================
-// 1. WARDROBE
-// ==========================================
 
 const wardrobe = {
     tops: [
@@ -43,9 +35,6 @@ const wardrobe = {
     ]
 };
 
-// ==========================================
-// 2. OUTFIT COLLECTION
-// ==========================================
 
 const aestheticLooks = {
     "College": [
@@ -105,9 +94,6 @@ const aestheticLooks = {
     ]
 };
 
-// ==========================================
-// 3. VARIABLES
-// ==========================================
 
 let selectedOccasion = "College";
 let currentOutfit = null;
@@ -120,10 +106,6 @@ try {
 } catch (error) {
     favourites = [];
 }
-
-// ==========================================
-// 4. CLOTHING PHOTOS
-// ==========================================
 
 const dresscodePhotoSets = {
     tops: [
@@ -158,10 +140,6 @@ function dresscodePinterestUrl(itemName, category) {
     return "https://www.pinterest.com/search/pins/?q=" +
         encodeURIComponent(itemName + " " + category + " aesthetic outfit");
 }
-
-// ==========================================
-// 5. GALLERY DESIGN
-// ==========================================
 
 function addDresscodeGalleryStyles() {
     if ($("dresscode-gallery-styles")) return;
@@ -259,11 +237,6 @@ function ensureDresscodeGallery() {
 
     return { gallery, detail };
 }
-
-// ==========================================
-// 6. SHOW CLOTHING PHOTO
-// ==========================================
-
 function showDresscodeItemPhoto(category, item) {
     if (!item) return;
 
@@ -287,11 +260,6 @@ function showDresscodeItemPhoto(category, item) {
 
     detail.style.display = "block";
 }
-
-// ==========================================
-// 7. RENDER CLOTHING GALLERY
-// ==========================================
-
 function renderDresscodePhotoGallery(outfit) {
     if (!outfit || !outfit.items) return;
 
@@ -333,9 +301,6 @@ function renderDresscodePhotoGallery(outfit) {
     if (detail) detail.style.display = "none";
 }
 
-// ==========================================
-// 8. THEME TOGGLE
-// ==========================================
 
 const themeToggle = $("theme-toggle");
 
@@ -356,9 +321,6 @@ if (themeToggle) {
     });
 }
 
-// ==========================================
-// 9. NAVIGATION
-// ==========================================
 
 function navigate(page) {
     document.querySelectorAll(".page").forEach(section => {
@@ -389,9 +351,6 @@ if ($("start-planning")) {
     $("start-planning").addEventListener("click", () => navigate("planner"));
 }
 
-// ==========================================
-// 10. OCCASION SELECTION
-// ==========================================
 
 function setOccasion(occasion) {
     if (!aestheticLooks[occasion]) return;
@@ -418,9 +377,6 @@ document.querySelectorAll(".occasion-card").forEach(button => {
     });
 });
 
-// ==========================================
-// 11. OUTFIT HELPERS
-// ==========================================
 
 function pickRandom(items) {
     return items[Math.floor(Math.random() * items.length)];
@@ -474,9 +430,6 @@ function getItem(category, name) {
     };
 }
 
-// ==========================================
-// 12. GENERATE OUTFIT
-// ==========================================
 
 function generateOutfit() {
     const looks = aestheticLooks[selectedOccasion] || aestheticLooks.College;
@@ -526,9 +479,6 @@ function generateOutfit() {
     };
 }
 
-// ==========================================
-// 13. DISPLAY OUTFIT
-// ==========================================
 
 function displayOutfit(outfit) {
     if (!outfit) return;
@@ -581,10 +531,6 @@ function displayOutfit(outfit) {
     renderDresscodePhotoGallery(outfit);
 }
 
-// ==========================================
-// 14. CLICK ON CLOTHING CARD
-// ==========================================
-
 if ($("outfit-preview")) {
     $("outfit-preview").addEventListener("click", event => {
         const card = event.target.closest(".clothing-card");
@@ -601,10 +547,6 @@ if ($("outfit-preview")) {
         }
     });
 }
-
-// ==========================================
-// 15. GENERATE BUTTONS
-// ==========================================
 
 if ($("generate-btn")) {
     $("generate-btn").addEventListener("click", () => {
@@ -631,10 +573,6 @@ if ($("style-select")) {
         displayOutfit(generateOutfit());
     });
 }
-
-// ==========================================
-// 16. MANUAL OUTFIT OPTIONS
-// ==========================================
 
 function fillManualOptions() {
     const categories = {
@@ -711,10 +649,6 @@ if ($("apply-manual")) {
         showToast("Your personal outfit is ready!");
     });
 }
-
-// ==========================================
-// 17. FAVOURITES
-// ==========================================
 
 function saveFavourites() {
     localStorage.setItem(
@@ -817,10 +751,6 @@ if ($("clear-favourites")) {
     });
 }
 
-// ==========================================
-// 18. RESET OUTFIT
-// ==========================================
-
 if ($("reset-btn")) {
     $("reset-btn").addEventListener("click", () => {
         currentOutfit = null;
@@ -859,10 +789,6 @@ if ($("reset-btn")) {
     });
 }
 
-// ==========================================
-// 19. TOAST NOTIFICATION
-// ==========================================
-
 function showToast(message) {
     const toast = $("toast");
 
@@ -882,10 +808,6 @@ function showToast(message) {
         toast.style.display = "none";
     }, 2300);
 }
-
-// ==========================================
-// 20. INITIALIZE WEBSITE
-// ==========================================
 
 function initializeWebsite() {
     fillManualOptions();
@@ -913,4 +835,3 @@ if (document.readyState === "loading") {
 } else {
     initializeWebsite();
 }
-m
